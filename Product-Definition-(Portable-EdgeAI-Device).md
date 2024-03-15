@@ -1,4 +1,3 @@
-# 1. Product Definition (Portable EdgeAI Device)
 Audio/Speech Recongition<br>
 Text to LLM<br>
 Receive Generated-Text (to Display Text on TFT-LCD)<br>
